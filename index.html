@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0C">
+<title>Dylan Cabrera — Desarrollador Web Junior</title>
+<meta name="description" content="Portafolio de Dylan Cabrera, desarrollador full stack. Proyectos, stack y contacto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="crt-overlay" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#inicio" class="nav-brand">~/Dylan<span class="cursor-blink">_</span></a>
+
+    <nav class="nav-tabs" id="navTabs">
+      <a href="#inicio" class="tab active" data-target="inicio"><span class="tab-dot"></span>index.html</a>
+      <a href="#sobre-mi" class="tab" data-target="sobre-mi"><span class="tab-dot"></span>about.js</a>
+      <a href="#proyectos" class="tab" data-target="proyectos"><span class="tab-dot"></span>projects/</a>
+      <a href="#skills" class="tab" data-target="skills"><span class="tab-dot"></span>skills.json</a>
+      <a href="#contacto" class="tab" data-target="contacto"><span class="tab-dot"></span>contact.sh</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div class="terminal-window" id="heroTerminal">
+        <div class="terminal-titlebar">
+          <div class="tl-dots"><span></span><span></span><span></span></div>
+          <span class="tl-title">zsh — Dylan@portfolio</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <p class="tline"><span class="prompt">Dylan@portfolio</span><span class="path"> ~ % </span><span class="typed" id="typedCmd"></span><span class="cursor-blink" id="typeCursor">▌</span></p>
+          <div class="tline-output" id="terminalOutput"></div>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+  <section class="section" id="sobre-mi">
+    <div class="section-inner">
+      <p class="code-comment">// about.js — Quién escribe este código</p>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Sobre mí</h2>
+          <p> Soy desarrollador de software junior con enfoque en construir soluciones web rápidas, funcionales y fáciles de mantener. Me gusta escribir código limpio y crear interfaces que no solo se vean bien, sino que también ofrezcan una buena experiencia al usuario. Para mí, aprender y mejorar constantemente es parte fundamental del desarrollo.</p>
+          <p> Trabajo principalmente con desarrollo web. Actualmente sigo fortaleciendo mis conocimientos en frontend mientras desarrollo proyectos que me permiten aprender, resolver problemas y aplicar buenas prácticas de programación.</p>
+          <div class="about-facts">
+            <div class="fact">
+              <span class="fact-num">1+</span>
+              <span class="fact-label">años programando</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">3+</span>
+              <span class="fact-label">proyectos entregados</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">100%</span>
+              <span class="fact-label">café consumido</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-code reveal">
+          <div class="code-window">
+            <div class="terminal-titlebar">
+              <div class="tl-dots"><span></span><span></span><span></span></div>
+              <span class="tl-title">about.js</span>
+            </div>
+            <pre class="code-block"><code><span class="c-key">const</span> <span class="c-var">Dylan</span> = {
+  <span class="c-prop">rol</span>: <span class="c-str">"Junior Software Developer"</span>,
+  <span class="c-prop">ubicacion</span>: <span class="c-str">"Remoto / LatAm"</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JavaScript"</span>, <span class="c-str">"GitHub"</span>],
+  <span class="c-prop">disponible</span>: <span class="c-bool">true</span>,
+  <span class="c-prop">contactar</span>: () <span class="c-key">=></span> <span class="c-str">"vamos a hablar ↓"</span>,
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section" id="proyectos">
+    <div class="section-inner">
+      <p class="code-comment">// projects/ — Lo último que construí</p>
+      <h2 class="section-title">Proyectos</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">🍲</div>
+            <span class="project-status status-live">Live</span>
+          </div>
+          <h3 class="project-name">Caldos Constitución — Plataforma Web Comercial</h3>
+          <p class="project-desc"> Desarrollo de una solución web para presentación de catálogo y servicios. Trabajo con estructura de proyecto,interfaz de usuario y manejo organizado de información.</p>
+          <ul class="project-tags">
+            <li>HTML</li><li>CSS</li><li>TypeScript</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">🎬</div>
+            <span class="project-status status-completed">Completado</span>
+          </div>
+          <h3 class="project-name">MovieFavs — Aplicación Android Nativa</h3>
+          <p class="project-desc"> Desarrollo de una aplicación para catalogación y gestión de contenido multimedia, trabajando con interfaces reactivas, componentes y manejo de estados.</p>
+          <ul class="project-tags">
+            <li>Kotlin</li><li>Jetpack Compose</li><li>Android Studio</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">🚗</div>
+            <span class="project-status status-completed">Completado</span>
+          </div>
+          <h3 class="project-name">MarbetesWeb — Plataforma Web Java MVC</h3>
+          <p class="project-desc"> Desarrollo de aplicación web empresarial con MVC y DAO, incluyendo integración con SQL Server mediante JDBC y gestión de registros.</p>
+          <ul class="project-tags">
+            <li>Java</li><li>Servlets</li><li>JDBC</li><li>SQL Server</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <p class="code-comment">// skills.json — Herramientas del día a día</p>
+      <h2 class="section-title">Stack</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3 class="skill-cat">"frontend"</h3>
+          <ul class="skill-tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-cat">"backend"</h3>
+          <ul class="skill-tags">
+            <li>JavaScript</li><li>REST APIs</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-cat">"Herramientas"</h3>
+          <ul class="skill-tags">
+            <li>Git</li><li>GitHub</li><li>VS Code</li><li>Figma</li>
+          </ul>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-cat">"Otros"</h3>
+          <ul class="skill-tags">
+            <li>Responsive Design</li><li>UI/UX</li><li>Consumo de APIs</li><li>Buenas prácticas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="section-inner">
+      <p class="code-comment">// contact.sh — hablemos</p>
+      <h2 class="section-title">Contacto</h2>
+
+      <div class="contact-grid">
+        <div class="contact-text reveal">
+          <p>¿Tenés un proyecto en mente o una vacante interesante? Escribime y te respondo en menos de 24 horas.</p>
+
+          <div class="contact-links">
+
+            <!-- Gmail -->
+            <a href="mailto:dylancabreraarias@gmail.com" class="contact-link">
+              <span class="cl-label">email</span>
+              <span class="cl-value">dylancabreraarias@gmail.com</span>
+            </a>
+
+             <!-- GitHub -->
+            <a href="https://github.com/bydylan-15" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-label">github</span>
+              <span class="cl-value">github.com/bydylan-15</span>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/dylan-cabrera-arias-682639352/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-label">linkedin</span>
+              <span class="cl-value">linkedin.com/in/dylan-cabrera-arias-682639352</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>// EOF — Dylan Cabrera © 2026 <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
