@@ -12,9 +12,9 @@ const typedCmdEl = document.getElementById('typedCmd');
 const outputEl = document.getElementById('terminalOutput');
 const cursorEl = document.getElementById('typeCursor');
 
-const command = '"Hola, soy Dylan"';
+const command = '"Bienvenido a mi portafolio"';
 const outputHTML = `
-<h1 class="out-name">Dylan Cabrera</h1><span class="out-accent">Desarrollador Web Junior</span>
+<h1 class="out-name">Dylan Joniel Cabrera Arias</h1><span class="out-accent">Desarrollador Web Junior</span>
 Desarrollo soluciones web modernas —
 Interfaces funcionales, código limpio y buenas prácticas.
 Disponible para oportunidades junior y proyectos freelance.`;
