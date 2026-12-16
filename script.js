@@ -14,7 +14,7 @@ const cursorEl = document.getElementById('typeCursor');
 
 const command = '"Hola, soy Dylan"';
 const outputHTML = `
-<span class="out-name"></span><span class="out-accent">Desarrollador Web Junior</span>
+<h1 class="out-name">Dylan Cabrera</h1><span class="out-accent">Desarrollador Web Junior</span>
 Desarrollo soluciones web modernas —
 Interfaces funcionales, código limpio y buenas prácticas.
 Disponible para oportunidades junior y proyectos freelance.`;
@@ -89,7 +89,7 @@ tabs.forEach(tab => {
   });
 });
 
-// cerrar el menú móvil si se toca afuera
+// Cerrar el menú móvil si se toca afuera
 document.addEventListener('click', (e) => {
   const clickedInsideMenu = navTabs.contains(e.target) || menuToggle.contains(e.target);
   if(!clickedInsideMenu && navTabs.classList.contains('open')){
@@ -116,28 +116,9 @@ const revealObserver = new IntersectionObserver((entries) => {
 revealEls.forEach(el => revealObserver.observe(el));
 
 // ============================================
-// FORMULARIO DE CONTACTO (demo front-end)
+// TICKER
 // ============================================
-const form = document.getElementById('contactForm');
-const statusEl = document.getElementById('formStatus');
-
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const submitBtn = form.querySelector('.form-submit');
-  const originalText = submitBtn.innerHTML;
-
-  submitBtn.innerHTML = '<span>ejecutando...</span>';
-  statusEl.textContent = '';
-  statusEl.style.color = 'var(--text-muted)';
-
-  setTimeout(() => {
-    statusEl.textContent = '✓ mensaje enviado — te responderé pronto';
-    statusEl.style.color = 'var(--ok)';
-    submitBtn.innerHTML = originalText;
-    form.reset();
-  }, 900);
-
-  // NOTA: esto es una simulación front-end.
-  // Para que el formulario envíe correos de verdad conectalo a un
-  // servicio como Formspree, EmailJS, o un backend propio.
-});
+const track = document.getElementById('tickerTrack');   
+const clone = track.firstElementChild.cloneNode(true);  
+clone.setAttribute('aria-hidden', 'true');              
+track.appendChild(clone);                               
