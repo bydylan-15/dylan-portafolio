@@ -32,9 +32,12 @@ Portafolio personal desarrollado con temática oscura estilo terminal para prese
 
 ```text
 dylan-portafolio/
-├── index.html          # Estructura principal del portafolio
+├── index.html          # Estructura principal, SEO (Open Graph + JSON-LD)
 ├── style.css           # Estilos, tokens de color y diseño responsive
 ├── script.js           # Interactividad y lógica de interfaz
+├── robots.txt          # Configuración de rastreo para buscadores
+├── sitemap.xml         # Mapa del sitio para Google Search Console
 ├── cv/
-│   └── CV-Dylan-Cabrera.pdf
+│   └── CV-Dylan-Joniel-Cabrera-Arias.pdf
 └── img/                # Capturas de proyectos y recursos visuales
+```
