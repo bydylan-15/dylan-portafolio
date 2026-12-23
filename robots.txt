@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bydylan-15.github.io/dylan-portafolio/sitemap.xml
