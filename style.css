@@ -320,6 +320,14 @@ ul{ list-style: none; }
   align-items: start;
 }
 
+.about-grid > *,
+.projects-grid > *,
+.skills-grid > *,
+.contact-grid > *{
+  min-width: 0;
+  max-width: 100%;
+}
+
 .about-text p{
   color: var(--text-muted);
   margin-bottom: 18px;
@@ -333,7 +341,7 @@ ul{ list-style: none; }
   flex-wrap: wrap;
 }
 
-.fact{ display: flex; flex-direction: column; }
+.fact{ display: flex; flex-direction: column; min-width: 0; }
 .fact-num{
   font-family: var(--font-mono);
   font-size: 1.8rem;
@@ -353,6 +361,7 @@ ul{ list-style: none; }
   font-size: 0.85rem;
   line-height: 1.8;
   overflow-x: auto;
+  max-width: 100%;
   color: var(--text-muted);
 }
 .c-key{ color: #FF8FA3; }
